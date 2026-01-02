@@ -115,17 +115,4 @@ The project uses various configuration files:
 - Code splitting
 - Efficient animations
 
-## 👨‍💻 Author
 
-**Lakshit Bamaniya**
-
-- GitHub: [@Lakshit-003](https://github.com/Lakshit-003)
-- LinkedIn: [Lakshit Bamaniya](https://www.linkedin.com/in/lakshitbamaniya/)
-- Twitter: [@BamaniyaLakshit](https://x.com/BamaniyaLakshit)
-
-##  Acknowledgments
-
-- Three.js for 3D capabilities
-- Framer Motion for animations
-- Tailwind CSS for styling
-- All other open-source libraries used in this project
